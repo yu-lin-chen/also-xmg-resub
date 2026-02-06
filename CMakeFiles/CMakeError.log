@@ -1,0 +1,151 @@
+Performing C++ SOURCE FILE Test HAS_FCOLOR_DIAGNOSTICS failed with the following output:
+Change Dir: /home/yulin/also-main/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_ae9e7/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_ae9e7.dir/build.make CMakeFiles/cmTC_ae9e7.dir/build
+gmake[1]: Entering directory '/home/yulin/also-main/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_ae9e7.dir/src.cxx.o
+/usr/bin/c++ -DHAS_FCOLOR_DIAGNOSTICS  -fcolor-diagnostics -std=gnu++17 -o CMakeFiles/cmTC_ae9e7.dir/src.cxx.o -c /home/yulin/also-main/CMakeFiles/CMakeTmp/src.cxx
+c++: error: unrecognized command-line option '-fcolor-diagnostics'
+gmake[1]: *** [CMakeFiles/cmTC_ae9e7.dir/build.make:78: CMakeFiles/cmTC_ae9e7.dir/src.cxx.o] Error 1
+gmake[1]: Leaving directory '/home/yulin/also-main/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_ae9e7/fast] Error 2
+
+
+Source file was:
+int main() { return 0; }
+Performing C++ SOURCE FILE Test HAS_WNO_gnu-anonymous-struct failed with the following output:
+Change Dir: /home/yulin/also-main/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_4f52d/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_4f52d.dir/build.make CMakeFiles/cmTC_4f52d.dir/build
+gmake[1]: Entering directory '/home/yulin/also-main/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_4f52d.dir/src.cxx.o
+/usr/bin/c++   -DHAS_WNO_gnu-anonymous-struct -Wno-gnu-anonymous-struct -std=gnu++17 -o CMakeFiles/cmTC_4f52d.dir/src.cxx.o -c /home/yulin/also-main/CMakeFiles/CMakeTmp/src.cxx
+<command-line>: warning: ISO C++11 requires whitespace after the macro name
+cc1plus: note: unrecognized command-line option '-Wno-gnu-anonymous-struct' may have been intended to silence earlier diagnostics
+Linking CXX executable cmTC_4f52d
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4f52d.dir/link.txt --verbose=1
+/usr/bin/c++ CMakeFiles/cmTC_4f52d.dir/src.cxx.o -o cmTC_4f52d 
+gmake[1]: Leaving directory '/home/yulin/also-main/CMakeFiles/CMakeTmp'
+
+
+Source file was:
+int main() { return 0; }
+Performing C++ SOURCE FILE Test HAS_WNO_nested-anon-types failed with the following output:
+Change Dir: /home/yulin/also-main/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_ce91b/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_ce91b.dir/build.make CMakeFiles/cmTC_ce91b.dir/build
+gmake[1]: Entering directory '/home/yulin/also-main/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_ce91b.dir/src.cxx.o
+/usr/bin/c++   -DHAS_WNO_nested-anon-types -Wno-nested-anon-types -std=gnu++17 -o CMakeFiles/cmTC_ce91b.dir/src.cxx.o -c /home/yulin/also-main/CMakeFiles/CMakeTmp/src.cxx
+<command-line>: warning: ISO C++11 requires whitespace after the macro name
+cc1plus: note: unrecognized command-line option '-Wno-nested-anon-types' may have been intended to silence earlier diagnostics
+Linking CXX executable cmTC_ce91b
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ce91b.dir/link.txt --verbose=1
+/usr/bin/c++ CMakeFiles/cmTC_ce91b.dir/src.cxx.o -o cmTC_ce91b 
+gmake[1]: Leaving directory '/home/yulin/also-main/CMakeFiles/CMakeTmp'
+
+
+Source file was:
+int main() { return 0; }
+Performing C++ SOURCE FILE Test HAS_WNO_unused-lambda-capture failed with the following output:
+Change Dir: /home/yulin/also-main/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_0bc06/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_0bc06.dir/build.make CMakeFiles/cmTC_0bc06.dir/build
+gmake[1]: Entering directory '/home/yulin/also-main/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_0bc06.dir/src.cxx.o
+/usr/bin/c++   -DHAS_WNO_unused-lambda-capture -Wno-unused-lambda-capture -std=gnu++17 -o CMakeFiles/cmTC_0bc06.dir/src.cxx.o -c /home/yulin/also-main/CMakeFiles/CMakeTmp/src.cxx
+<command-line>: warning: ISO C++11 requires whitespace after the macro name
+cc1plus: note: unrecognized command-line option '-Wno-unused-lambda-capture' may have been intended to silence earlier diagnostics
+Linking CXX executable cmTC_0bc06
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0bc06.dir/link.txt --verbose=1
+/usr/bin/c++ CMakeFiles/cmTC_0bc06.dir/src.cxx.o -o cmTC_0bc06 
+gmake[1]: Leaving directory '/home/yulin/also-main/CMakeFiles/CMakeTmp'
+
+
+Source file was:
+int main() { return 0; }
+Performing C++ SOURCE FILE Test HAS_WNO_unused-private-field failed with the following output:
+Change Dir: /home/yulin/also-main/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_ee91c/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_ee91c.dir/build.make CMakeFiles/cmTC_ee91c.dir/build
+gmake[1]: Entering directory '/home/yulin/also-main/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_ee91c.dir/src.cxx.o
+/usr/bin/c++   -DHAS_WNO_unused-private-field -Wno-unused-private-field -std=gnu++17 -o CMakeFiles/cmTC_ee91c.dir/src.cxx.o -c /home/yulin/also-main/CMakeFiles/CMakeTmp/src.cxx
+<command-line>: warning: ISO C++11 requires whitespace after the macro name
+cc1plus: note: unrecognized command-line option '-Wno-unused-private-field' may have been intended to silence earlier diagnostics
+Linking CXX executable cmTC_ee91c
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ee91c.dir/link.txt --verbose=1
+/usr/bin/c++ CMakeFiles/cmTC_ee91c.dir/src.cxx.o -o cmTC_ee91c 
+gmake[1]: Leaving directory '/home/yulin/also-main/CMakeFiles/CMakeTmp'
+
+
+Source file was:
+int main() { return 0; }
+Performing C++ SOURCE FILE Test HAS_WNO_inconsistent-missing-override failed with the following output:
+Change Dir: /home/yulin/also-main/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_1838c/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_1838c.dir/build.make CMakeFiles/cmTC_1838c.dir/build
+gmake[1]: Entering directory '/home/yulin/also-main/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_1838c.dir/src.cxx.o
+/usr/bin/c++   -DHAS_WNO_inconsistent-missing-override -Wno-inconsistent-missing-override -std=gnu++17 -o CMakeFiles/cmTC_1838c.dir/src.cxx.o -c /home/yulin/also-main/CMakeFiles/CMakeTmp/src.cxx
+<command-line>: warning: ISO C++11 requires whitespace after the macro name
+cc1plus: note: unrecognized command-line option '-Wno-inconsistent-missing-override' may have been intended to silence earlier diagnostics
+Linking CXX executable cmTC_1838c
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1838c.dir/link.txt --verbose=1
+/usr/bin/c++ CMakeFiles/cmTC_1838c.dir/src.cxx.o -o cmTC_1838c 
+gmake[1]: Leaving directory '/home/yulin/also-main/CMakeFiles/CMakeTmp'
+
+
+Source file was:
+int main() { return 0; }
+Performing C++ SOURCE FILE Test HAS_WNO_range-loop-analysis failed with the following output:
+Change Dir: /home/yulin/also-main/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_31fb7/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_31fb7.dir/build.make CMakeFiles/cmTC_31fb7.dir/build
+gmake[1]: Entering directory '/home/yulin/also-main/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_31fb7.dir/src.cxx.o
+/usr/bin/c++   -DHAS_WNO_range-loop-analysis -Wno-range-loop-analysis -std=gnu++17 -o CMakeFiles/cmTC_31fb7.dir/src.cxx.o -c /home/yulin/also-main/CMakeFiles/CMakeTmp/src.cxx
+<command-line>: warning: ISO C++11 requires whitespace after the macro name
+cc1plus: note: unrecognized command-line option '-Wno-range-loop-analysis' may have been intended to silence earlier diagnostics
+Linking CXX executable cmTC_31fb7
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_31fb7.dir/link.txt --verbose=1
+/usr/bin/c++ CMakeFiles/cmTC_31fb7.dir/src.cxx.o -o cmTC_31fb7 
+gmake[1]: Leaving directory '/home/yulin/also-main/CMakeFiles/CMakeTmp'
+
+
+Source file was:
+int main() { return 0; }
+Performing C++ SOURCE FILE Test HAS_WNO_tautological-overlap-compare failed with the following output:
+Change Dir: /home/yulin/also-main/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_6ee52/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_6ee52.dir/build.make CMakeFiles/cmTC_6ee52.dir/build
+gmake[1]: Entering directory '/home/yulin/also-main/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_6ee52.dir/src.cxx.o
+/usr/bin/c++   -DHAS_WNO_tautological-overlap-compare -Wno-tautological-overlap-compare -std=gnu++17 -o CMakeFiles/cmTC_6ee52.dir/src.cxx.o -c /home/yulin/also-main/CMakeFiles/CMakeTmp/src.cxx
+<command-line>: warning: ISO C++11 requires whitespace after the macro name
+cc1plus: note: unrecognized command-line option '-Wno-tautological-overlap-compare' may have been intended to silence earlier diagnostics
+Linking CXX executable cmTC_6ee52
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6ee52.dir/link.txt --verbose=1
+/usr/bin/c++ CMakeFiles/cmTC_6ee52.dir/src.cxx.o -o cmTC_6ee52 
+gmake[1]: Leaving directory '/home/yulin/also-main/CMakeFiles/CMakeTmp'
+
+
+Source file was:
+int main() { return 0; }
+Performing C++ SOURCE FILE Test HAS_WNO_macro-redefined failed with the following output:
+Change Dir: /home/yulin/also-main/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_24dd4/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_24dd4.dir/build.make CMakeFiles/cmTC_24dd4.dir/build
+gmake[1]: Entering directory '/home/yulin/also-main/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_24dd4.dir/src.cxx.o
+/usr/bin/c++   -DHAS_WNO_macro-redefined -Wno-macro-redefined -std=gnu++17 -o CMakeFiles/cmTC_24dd4.dir/src.cxx.o -c /home/yulin/also-main/CMakeFiles/CMakeTmp/src.cxx
+<command-line>: warning: ISO C++11 requires whitespace after the macro name
+cc1plus: note: unrecognized command-line option '-Wno-macro-redefined' may have been intended to silence earlier diagnostics
+Linking CXX executable cmTC_24dd4
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_24dd4.dir/link.txt --verbose=1
+/usr/bin/c++ CMakeFiles/cmTC_24dd4.dir/src.cxx.o -o cmTC_24dd4 
+gmake[1]: Leaving directory '/home/yulin/also-main/CMakeFiles/CMakeTmp'
+
+
+Source file was:
+int main() { return 0; }

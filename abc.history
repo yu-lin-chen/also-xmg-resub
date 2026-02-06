@@ -1,0 +1,14 @@
+resub -k 10 
+resub -K 10 
+ if -K 6
+read /home/yulin/testcase/epfl/i2c.aig
+if -K 6
+read /home/yulin/testcase/epfl/i2c.bench
+read /home/yulin/testcase/epfl/div.aig
+rs -K 6
+resub -K 6
+read /home/yulin/testcase/epfl/div.bench
+strash
+read /home/yulin/testcase/epfl/log2.bench
+source -s abc.rc
+read /home/yulin/testcase/priority.bench
